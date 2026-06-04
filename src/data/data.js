@@ -1,0 +1,87 @@
+export const departments = [
+  { id:'brain', name:'Brain', sub:'Neurology', icon:'🧠', color:'#7c3aed', bg:'#ede9fe', tc:'#6d28d9',
+    conditions:['Brain Tumour','Stroke','Epilepsy',"Alzheimer's",'Migraine',"Parkinson's"],
+    tests:[{name:'MRI Brain',desc:'Lesions, tumours, bleeding',icon:'🔬'},{name:'CT Scan Head',desc:'Stroke, haemorrhage',icon:'📷'},{name:'EEG',desc:'Epilepsy activity',icon:'📊'},{name:'Cognitive Test',desc:"Alzheimer's screen",icon:'📝'}],
+    stories:[{initials:'RK',name:'Ramesh K., 34 — Chennai',condition:'Brain Tumour',story:'Diagnosed Grade 2 glioma. Surgery + radiation. MRI clear in 8 months.',recovery:'Recovered in 8 months'},{initials:'PA',name:'Priya A., 27 — Mumbai',condition:'Epilepsy',story:'Seizures 2 years. AI-analysed EEG adjusted medication. Seizure-free 14 months.',recovery:'Seizure-free 14 months'}]},
+  { id:'heart', name:'Heart', sub:'Cardiology', icon:'❤️', color:'#dc2626', bg:'#fee2e2', tc:'#b91c1c',
+    conditions:['Heart Attack','Arrhythmia','Valve Disorder','Hypertension','Heart Failure'],
+    tests:[{name:'ECG',desc:'Rhythm, ST changes',icon:'📈'},{name:'Echocardiogram',desc:'Valve, ejection fraction',icon:'🔬'},{name:'Cardiac Enzymes',desc:'Troponin, CK-MB',icon:'🩸'},{name:'Angiography',desc:'Artery blockages',icon:'📷'}],
+    stories:[{initials:'MR',name:'Mohan R., 52 — Hyderabad',condition:'Heart Attack',story:'Minor attack at 42. Stent placed. AI ECG caught re-stenosis in follow-up.',recovery:'No re-infarction 10 years'},{initials:'SA',name:'Sunita A., 38 — Bangalore',condition:'Atrial Fibrillation',story:'AF diagnosed via AI ECG. On anticoagulants. No stroke in 18 months.',recovery:'Stroke-free 18 months'}]},
+  { id:'kidney', name:'Kidney', sub:'Nephrology', icon:'🫘', color:'#2563eb', bg:'#dbeafe', tc:'#1e40af',
+    conditions:['CKD','Kidney Stones','UTI','Renal Failure','Nephrotic Syndrome'],
+    tests:[{name:'KFT Panel',desc:'Creatinine, urea',icon:'🩸'},{name:'Urine Routine',desc:'Protein, RBC, casts',icon:'🔬'},{name:'Kidney Ultrasound',desc:'Stones, obstruction',icon:'📷'},{name:'GFR / eGFR',desc:'CKD staging',icon:'📊'}],
+    stories:[{initials:'VK',name:'Vijay K., 55 — Chennai',condition:'CKD Stage 3',story:'AI trend detected CKD Stage 3. Diet + ACE inhibitor. GFR improved 38→52.',recovery:'GFR improved to Stage 2'},{initials:'AL',name:'Anita L., 32 — Pune',condition:'Kidney Stones',story:'AI found oxalate pattern. Citrate supplements. Stone-free 1 year.',recovery:'Stone-free 1 year'}]},
+  { id:'cancer', name:'Cancer', sub:'Oncology', icon:'🎗️', color:'#059669', bg:'#dcfce7', tc:'#166534',
+    conditions:['Breast Cancer','Lung Cancer','Blood Cancer','Colon Cancer','Liver Cancer'],
+    tests:[{name:'Biopsy Report',desc:'Cancer type, grade, stage',icon:'🔬'},{name:'Tumour Markers',desc:'CEA, CA-125, PSA',icon:'🩸'},{name:'PET Scan',desc:'Metastasis detection',icon:'📷'},{name:'Blood Smear',desc:'Leukaemia screen',icon:'🔬'}],
+    stories:[{initials:'DP',name:'Deepa P., 44 — Delhi',condition:'Breast Cancer Stage 2',story:'Early detection via AI mammogram. Lumpectomy + chemo. Full remission 2 years.',recovery:'In remission 2 years'},{initials:'RS',name:'Rajesh S., 60 — Kolkata',condition:'Colorectal Cancer Stage 1',story:'AI stool DNA analysis. Surgery only, no chemo needed. Fully recovered.',recovery:'Fully recovered'}]},
+  { id:'liver', name:'Liver', sub:'Hepatology', icon:'🫀', color:'#d97706', bg:'#fef3c7', tc:'#b45309',
+    conditions:['Hepatitis B/C','Fatty Liver','Cirrhosis','Liver Cancer','Jaundice'],
+    tests:[{name:'LFT Panel',desc:'ALT, AST, bilirubin',icon:'🩸'},{name:'Hepatitis Serology',desc:'HBsAg, Anti-HCV',icon:'🔬'},{name:'FibroScan',desc:'Liver stiffness',icon:'📷'},{name:'Liver Ultrasound',desc:'Size, echogenicity',icon:'📷'}],
+    stories:[{initials:'NK',name:'Nisha K., 35 — Mumbai',condition:'Hepatitis C',story:'HCV detected via AI LFT pattern. DAA therapy 12 weeks. Viral load undetectable.',recovery:'Virus undetectable'},{initials:'PR',name:'Prakash R., 48 — Chennai',condition:'Fatty Liver Grade 2',story:'AI diet plan + exercise. Reduced to Grade 1 in 6 months. ALT normalised.',recovery:'Grade 1 in 6 months'}]},
+  { id:'lungs', name:'Lungs', sub:'Pulmonology', icon:'🫁', color:'#0891b2', bg:'#ecfeff', tc:'#0e7490',
+    conditions:['Tuberculosis','Asthma','COPD','Pneumonia','Lung Cancer'],
+    tests:[{name:'Chest X-Ray',desc:'Infection, opacity',icon:'📷'},{name:'CT Chest',desc:'Nodules, TB cavities',icon:'📷'},{name:'Spirometry',desc:'FEV1, FVC, obstruction',icon:'📊'},{name:'Sputum Test',desc:'TB, bacterial culture',icon:'🔬'}],
+    stories:[{initials:'TM',name:'Tarun M., 28 — Chennai',condition:'Tuberculosis',story:'TB missed clinically. AI X-ray detected it. DOTS therapy 6 months. Fully cured.',recovery:'Fully cured — X-ray clear'},{initials:'LK',name:'Lakshmi K., 40 — Coimbatore',condition:'Severe Asthma',story:'AI spirometry found reversible obstruction. New inhaler improved FEV1 by 35%.',recovery:'FEV1 improved 35%'}]},
+  { id:'nervous', name:'Nervous', sub:'Neurology', icon:'⚡', color:'#db2777', bg:'#fce7f3', tc:'#9d174d',
+    conditions:['Neuropathy',"Parkinson's",'Multiple Sclerosis','Nerve Damage','Carpal Tunnel'],
+    tests:[{name:'NCV Test',desc:'Nerve conduction velocity',icon:'📊'},{name:'EMG',desc:'Muscle electrical signals',icon:'📈'},{name:'Spinal MRI',desc:'Disc, cord, nerve',icon:'📷'},{name:'Nerve Biopsy',desc:'Damage classification',icon:'🔬'}],
+    stories:[{initials:'KM',name:'Kumar M., 58 — Madurai',condition:'Diabetic Neuropathy',story:'Early NCV detection. Glucose control + B12. No progression 2 years.',recovery:'No progression 2 years'},{initials:'SR',name:'Smita R., 33 — Pune',condition:'Multiple Sclerosis',story:'MS via spinal MRI. Disease-modifying therapy. No new lesions 18 months.',recovery:'No new lesions 18 months'}]},
+  { id:'blood', name:'Blood', sub:'Haematology', icon:'🩸', color:'#dc2626', bg:'#fff1f2', tc:'#991b1b',
+    conditions:['Anaemia','Leukaemia','Clotting Disorders','Thalassaemia','Sickle Cell'],
+    tests:[{name:'CBC',desc:'All blood cell parameters',icon:'🩸'},{name:'Blood Smear',desc:'Cell morphology',icon:'🔬'},{name:'Bone Marrow Biopsy',desc:'Leukaemia, aplastic anaemia',icon:'🔬'},{name:'Coagulation Panel',desc:'PT, INR, APTT',icon:'📊'}],
+    stories:[{initials:'RJ',name:'Ravi J., 25 — Bangalore',condition:'AML Leukaemia',story:'Blast cells in smear AI analysis. Chemo + BMT. Complete remission.',recovery:'In complete remission'},{initials:'GM',name:'Geetha M., 29 — Chennai',condition:'Thalassaemia Trait',story:'CBC AI found trait. Genetic counselling. Healthy child born after screening.',recovery:'Healthy family outcome'}]},
+  { id:'bones', name:'Bones', sub:'Orthopaedics', icon:'🦴', color:'#64748b', bg:'#f1f5f9', tc:'#475569',
+    conditions:['Fractures','Arthritis','Osteoporosis','Bone Cancer','Spine Issues'],
+    tests:[{name:'X-Ray',desc:'Fractures, alignment',icon:'📷'},{name:'DEXA Scan',desc:'Bone mineral density',icon:'📊'},{name:'MRI Joint',desc:'Cartilage, ligament',icon:'📷'},{name:'Calcium / Vit D',desc:'Bone health markers',icon:'🩸'}],
+    stories:[{initials:'HK',name:'Hari K., 45 — Hyderabad',condition:'Hairline Fracture',story:'AI X-ray flagged missed fracture. Proper immobilisation. Healed in 6 weeks.',recovery:'Healed in 6 weeks'},{initials:'MM',name:'Meena M., 62 — Delhi',condition:'Osteoporosis',story:'DEXA AI (T-score -2.8). Bisphosphonate + calcium. No fractures 3 years.',recovery:'No fractures 3 years'}]},
+  { id:'hormones', name:'Hormones', sub:'Endocrinology', icon:'⚙️', color:'#b45309', bg:'#fefce8', tc:'#854d0e',
+    conditions:['Diabetes','Thyroid Disorders','PCOD/PCOS','Adrenal Disorder','Vitamin Deficiency'],
+    tests:[{name:'HbA1c',desc:'3-month sugar average',icon:'🩸'},{name:'TSH / T3 / T4',desc:'Thyroid function',icon:'🩸'},{name:'Hormone Panel',desc:'LH, FSH, cortisol',icon:'🩸'},{name:'OGTT',desc:'Diabetes diagnosis',icon:'📊'}],
+    stories:[{initials:'AK',name:'Arjun K., 38 — Bangalore',condition:'Pre-Diabetes',story:'AI HbA1c trend caught pre-diabetes. Lifestyle only — HbA1c 6.1 to 5.4.',recovery:'HbA1c normalised'},{initials:'FN',name:'Fatima N., 27 — Chennai',condition:'PCOS',story:'Hormone panel + ultrasound AI. Metformin + diet. Conceived naturally after 1 year.',recovery:'Conceived naturally'}]},
+  { id:'digestive', name:'Digestive', sub:'Gastroenterology', icon:'🫃', color:'#059669', bg:'#ecfdf5', tc:'#065f46',
+    conditions:['IBS','Peptic Ulcer',"Crohn's Disease",'Colon Cancer','Hepatitis'],
+    tests:[{name:'Endoscopy Report',desc:'Ulcers, polyps',icon:'📷'},{name:'Stool Test',desc:'Blood, H. pylori',icon:'🔬'},{name:'Colonoscopy',desc:'Colon lining, polyps',icon:'📷'},{name:'CT Abdomen',desc:'Organ masses',icon:'📷'}],
+    stories:[{initials:'BP',name:'Bala P., 52 — Coimbatore',condition:'Colon Polyp',story:'AI colonoscopy found polyp before malignant. Removed. Surveillance every 3 years.',recovery:'Cancer prevented'},{initials:'RP',name:'Rohini P., 35 — Mumbai',condition:'H. Pylori Ulcer',story:'Stool antigen AI analysis. Triple therapy 2 weeks. Endoscopy confirmed healing.',recovery:'Completely healed'}]},
+  { id:'mental', name:'Mental Health', sub:'Psychiatry', icon:'🧘', color:'#7c3aed', bg:'#faf5ff', tc:'#6b21a8',
+    conditions:['Depression','Anxiety','Schizophrenia','OCD','PTSD','Bipolar Disorder'],
+    tests:[{name:'PHQ-9 Score',desc:'Depression severity',icon:'📝'},{name:'GAD-7 Score',desc:'Anxiety level',icon:'📝'},{name:'DASS-21',desc:'Stress, anxiety, depression',icon:'📊'},{name:'Brain MRI',desc:'Structural changes',icon:'📷'}],
+    stories:[{initials:'SK',name:'Suresh K., 29 — Bengaluru',condition:'Severe Depression',story:'PHQ-9 18 → CBT + medication 6 months → PHQ-9 now 3. Full life restored.',recovery:'PHQ-9 from 18 to 3'},{initials:'NT',name:'Nandini T., 24 — Hyderabad',condition:'OCD',story:'ERP therapy + AI symptom tracking. 80% symptom reduction in 9 months.',recovery:'80% symptom reduction'}]},
+];
+
+export const news = [
+  { icon:'💉', tag:'Infectious', tagBg:'#dbeafe', tagTc:'#1e40af', title:'New dengue vaccine approved in India', desc:'ICMR approves first domestic dengue vaccine for adults above 18', time:'2 hrs ago' },
+  { icon:'🧬', tag:'Cancer', tagBg:'#dcfce7', tagTc:'#166534', title:'AI detects cancer 2× faster than radiologists', desc:'Deep-learning model achieves 94% accuracy in early-stage detection', time:'5 hrs ago' },
+  { icon:'🧠', tag:'Brain', tagBg:'#ede9fe', tagTc:'#6d28d9', title:"Breakthrough in Alzheimer's treatment", desc:'New drug slows cognitive decline by 35% in Phase 3 trials', time:'1 day ago' },
+  { icon:'❤️', tag:'Heart', tagBg:'#fee2e2', tagTc:'#b91c1c', title:'Smartwatch ECG validated by AIIMS study', desc:'Consumer-grade ECG accepted for atrial fibrillation detection', time:'2 days ago' },
+  { icon:'🫁', tag:'Lungs', tagBg:'#ecfeff', tagTc:'#0e7490', title:'New TB drug cuts treatment to 4 months', desc:'BPaL regimen shows high efficacy in drug-resistant TB patients', time:'3 days ago' },
+  { icon:'🩸', tag:'Blood', tagBg:'#fff1f2', tagTc:'#991b1b', title:'AI blood test detects 8 cancers simultaneously', desc:'Single blood draw liquid biopsy can identify multiple cancers', time:'4 days ago' },
+];
+
+export const medicines = [
+  { name:'Paracetamol 500mg', use:'Fever & headache', when:'Every 6 hrs after food', max:'Max 4 tablets/day', caution:'Avoid in liver disease' },
+  { name:'Cetirizine 10mg', use:'Cold & allergies', when:'1 tablet at night', max:'1/day', caution:'Avoid driving' },
+  { name:'Antacid (Gelusil)', use:'Acidity & indigestion', when:'2 tsp after meals', max:'3 times/day', caution:'Not for long-term use' },
+  { name:'ORS Sachets', use:'Diarrhoea & dehydration', when:'Sip throughout the day', max:'As needed', caution:'Dissolve in 1L clean water' },
+  { name:'Ibuprofen 400mg', use:'Pain & inflammation', when:'Every 8 hrs after food', max:'3 tablets/day', caution:'Avoid on empty stomach' },
+];
+
+export const hospitals = [
+  { name:'Apollo Hospital', type:'Multi-specialty', dist:'1.2 km', rating:'4.8', phone:'044-2829-0200' },
+  { name:'Govt. General Hospital', type:'Primary Health Centre', dist:'0.8 km', rating:'4.2', phone:'044-2530-5000' },
+  { name:'Fortis Malar Hospital', type:'Cardiology & Oncology', dist:'3.4 km', rating:'4.7', phone:'044-4289-2222' },
+  { name:'AIIMS Chennai', type:'All Departments', dist:'5.1 km', rating:'4.9', phone:'044-2476-6000' },
+];
+
+export const symptoms = ['Fever','Headache','Fatigue','Cough','Chest pain','Nausea','Shortness of breath','Joint pain','Skin rash','Dizziness','Abdominal pain','Weight loss'];
+
+export const reportTypes = [
+  { name:'X-Ray', desc:'Bones, lungs, chest', icon:'📷' },
+  { name:'MRI Scan', desc:'Brain, spine, joints', icon:'🧲' },
+  { name:'CT Scan', desc:'Organs, head, abdomen', icon:'🔬' },
+  { name:'ECG / Echo', desc:'Heart rhythm, valves', icon:'📈' },
+  { name:'Blood Test', desc:'CBC, LFT, KFT, thyroid', icon:'🩸' },
+  { name:'Biopsy Report', desc:'Cancer pathology text', icon:'📋' },
+  { name:'Urine Test', desc:'Kidney, infection, sugar', icon:'🔬' },
+  { name:'Psych Assessment', desc:'PHQ-9, GAD-7, DASS-21', icon:'📝' },
+];

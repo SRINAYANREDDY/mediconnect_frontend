@@ -1,0 +1,57 @@
+{
+  "nav": {
+    "home": "Home", "upload": "Upload Report", "reports": "My Reports",
+    "community": "Community", "profile": "My Profile", "login": "Login",
+    "doctors": "Find Doctors", "vaccinations": "Vaccinations", "medicines": "Medicines"
+  },
+  "home": {
+    "title": "Your Health Intelligence Hub",
+    "subtitle": "AI-powered report analysis, medical news and community recovery stories",
+    "upload_cta": "Upload a Report", "browse_cta": "Browse Recoveries",
+    "news": "Latest Medical News", "departments": "Medical Departments",
+    "nearby": "Nearby Medical Centres", "medicines": "Common Medicines Guide",
+    "symptom": "Symptom Checker", "emergency": "Emergency SOS — Locate Nearest Hospital"
+  },
+  "upload": {
+    "title": "Upload for AI Analysis", "step1": "Step 1 — Select department",
+    "step2": "Step 2 — Select report type", "step3": "Step 3 — Upload your file",
+    "analyse": "Analyse with AI", "encrypted": "All reports are end-to-end encrypted"
+  },
+  "doctors": {
+    "title": "Find Doctors", "search": "Search by name or specialization",
+    "book": "Book Consultation", "available": "Available slots", "fee": "Consultation fee"
+  },
+  "booking": {
+    "title": "Book Consultation", "type": "Consultation type", "date": "Select date",
+    "time": "Select time slot", "reason": "Reason for visit",
+    "confirm": "Confirm Booking", "success": "Consultation booked successfully!"
+  },
+  "medicines": {
+    "title": "Medicine Interaction Checker", "add": "Add medicine",
+    "check": "Check Interactions", "safe": "No interactions found",
+    "warning": "Interaction detected", "severe": "Severe interaction — do not combine"
+  },
+  "vaccinations": {
+    "title": "Vaccination Tracker", "add": "Add Vaccination",
+    "due": "Due Soon", "completed": "Completed",
+    "name": "Vaccine name", "date": "Date administered", "next_due": "Next due date"
+  },
+  "trends": {
+    "title": "Health Trends", "haemoglobin": "Haemoglobin",
+    "sugar": "Blood Sugar (HbA1c)", "creatinine": "Creatinine",
+    "tsh": "TSH (Thyroid)", "select": "Select parameter"
+  },
+  "community": {
+    "title": "Recovery Community", "share": "Share Your Story",
+    "ask": "Ask Community", "filter": "Filter by condition"
+  },
+  "profile": {
+    "title": "My Profile", "reports": "My Reports", "vaccinations": "Vaccinations",
+    "consultations": "Consultations", "language": "Language", "signout": "Sign Out"
+  },
+  "common": {
+    "loading": "Loading...", "error": "Something went wrong", "retry": "Try again",
+    "cancel": "Cancel", "save": "Save", "close": "Close",
+    "back": "Back", "next": "Next", "submit": "Submit"
+  }
+}
